@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beer Prediction App</title>
+</head>
+<body>
+    <h1>🍺 Beer Consumption Dashboard</h1>
+    <div>{{ plot|safe }}</div>
+
+    <h3>Predict Total Litres of Pure Alcohol</h3>
+    <form action="/predict" method="post">
+        <label>Country:</label>
+        <input type="text" name="country" required><br><br>
+
+        <label>Beer Servings:</label>
+        <input type="number" name="beer" required><br><br>
+
+        <label>Spirit Servings:</label>
+        <input type="number" name="spirit" required><br><br>
+
+        <label>Wine Servings:</label>
+        <input type="number" name="wine" required><br><br>
+
+        <label>Continent:</label>
+        <input type="text" name="continent" required><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+</body>
+</html>
